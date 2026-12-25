@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Without Shorts",
+  "description": "A focused, dark-mode YouTube client with Google Sign-In that excludes Shorts at the API level across Home, Search, Subscriptions, and Watch History.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
